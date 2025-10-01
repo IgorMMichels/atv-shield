@@ -1,0 +1,146 @@
+/************************************************
+Poppins Font
+************************************************/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+a {
+    color: #000000;
+    text-decoration: none;
+}
+
+/************************************************
+Reset
+************************************************/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/************************************************
+HTML
+************************************************/
+
+html {
+    font-family: 'Poppins';
+    scroll-behavior: smooth;
+    background-color: #FFFFFF;
+}
+
+html {
+  font-size: calc(15px + 0.390625vw);
+  font-size: 1rem;
+  margin: 1vw 10vw;
+  color: black;
+  background-color: none;
+}
+
+ul li {
+    list-style-type: none;
+}
+
+/************************************************
+HEADER
+************************************************/
+
+header nav ul li {
+  margin: 1vw;
+}
+
+header {
+  text-align: center;
+  font-size: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #03045E; 
+  margin-bottom: 5vw;
+}
+
+header nav ul {
+  display: flex;
+}
+
+
+.login a {
+  padding: 10px 25px;
+  background-color: #03045E;
+  border-radius: 5px;
+  color: white;
+  font-weight: bolder;
+}
+
+/************************************************
+inicio
+************************************************/
+
+.inicio {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 5vw;
+}
+
+.inicio .esquerda {
+  width: 40%;
+}
+
+.inicio .esquerda h1 {
+  font-size: 3rem;
+  font-weight: bolder;
+  color: #03045E;
+  margin-bottom: 1vw; 
+}
+
+.inicio .esquerda p {
+  margin-bottom: 2rem;
+  font-size: 1.2rem;
+}
+
+.inicio .esquerda button {
+  padding: 15px 25px;
+  background-color: #0098FF;
+  border-radius: 5px;
+  border: none;
+  transition: 0.3s all ease;
+}
+
+.inicio .esquerda a {
+  font-size: 1rem;
+  font-weight: bolder;
+  color: white;
+}
+
+.inicio .esquerda button:hover {
+  transform: translateY(-3px);
+}
+
+/************************************************
+Servicos
+************************************************/
+
+.servicos {
+  text-align: center;
+}
+
+.servicos h2 {
+  font-size: 1.5rem;
+}
+
+.servicos ul {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.servicos li {
+  margin: 3vw;
+}
+
+.servicos li img {
+  background-color: #f5f5f5;
+  padding: .5vw;
+  border-radius: 10px;
+}
